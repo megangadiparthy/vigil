@@ -1,0 +1,499 @@
+{
+  "budget_false_alarms_per_100_nights": 1.0,
+  "dev_people": 100,
+  "test_people": 200,
+  "methods": [
+    {
+      "method": "Resting HR only",
+      "setting": 3.5,
+      "sensitivity": 0.4,
+      "caught_before_symptoms": 0.234,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 1.01,
+      "false_alarms_per_year": 3.7,
+      "sens_moderate": 0.534,
+      "sens_mild": 0.165,
+      "episodes": 435,
+      "sens_ci_low": 0.352,
+      "sens_ci_high": 0.448,
+      "met_budget": true
+    },
+    {
+      "method": "2-of-5 metrics, same night",
+      "setting": 2.25,
+      "sensitivity": 0.736,
+      "caught_before_symptoms": 0.526,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 0.96,
+      "false_alarms_per_year": 3.5,
+      "sens_moderate": 0.931,
+      "sens_mild": 0.392,
+      "episodes": 435,
+      "sens_ci_low": 0.696,
+      "sens_ci_high": 0.773,
+      "met_budget": true
+    },
+    {
+      "method": "Vigil",
+      "setting": 3.0,
+      "sensitivity": 0.791,
+      "caught_before_symptoms": 0.492,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 0.85,
+      "false_alarms_per_year": 3.1,
+      "sens_moderate": 0.96,
+      "sens_mild": 0.494,
+      "episodes": 435,
+      "sens_ci_low": 0.752,
+      "sens_ci_high": 0.829,
+      "met_budget": true
+    }
+  ],
+  "ablations": [
+    {
+      "method": "Vigil, full",
+      "setting": 3.0,
+      "sensitivity": 0.791,
+      "caught_before_symptoms": 0.492,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 0.85,
+      "false_alarms_per_year": 3.1,
+      "sens_moderate": 0.96,
+      "sens_mild": 0.494,
+      "episodes": 435,
+      "sens_ci_low": 0.752,
+      "sens_ci_high": 0.829,
+      "met_budget": true
+    },
+    {
+      "method": "without the trend rule",
+      "setting": 2.25,
+      "sensitivity": 0.736,
+      "caught_before_symptoms": 0.526,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 0.96,
+      "false_alarms_per_year": 3.5,
+      "sens_moderate": 0.931,
+      "sens_mild": 0.392,
+      "episodes": 435,
+      "sens_ci_low": 0.696,
+      "sens_ci_high": 0.773,
+      "met_budget": true
+    },
+    {
+      "method": "without two-metric agreement",
+      "setting": 25.0,
+      "sensitivity": 0.221,
+      "caught_before_symptoms": 0.099,
+      "median_lead_days": -1.0,
+      "false_alarms_per_100_nights": 1.28,
+      "false_alarms_per_year": 4.7,
+      "sens_moderate": 0.26,
+      "sens_mild": 0.152,
+      "episodes": 435,
+      "sens_ci_low": 0.186,
+      "sens_ci_high": 0.259,
+      "met_budget": false
+    },
+    {
+      "method": "with the baseline guard on",
+      "setting": 4.0,
+      "sensitivity": 0.724,
+      "caught_before_symptoms": 0.434,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 0.79,
+      "false_alarms_per_year": 2.9,
+      "sens_moderate": 0.903,
+      "sens_mild": 0.411,
+      "episodes": 435,
+      "sens_ci_low": 0.679,
+      "sens_ci_high": 0.764,
+      "met_budget": true
+    },
+    {
+      "method": "with mean/SD baselines",
+      "setting": 2.5,
+      "sensitivity": 0.805,
+      "caught_before_symptoms": 0.49,
+      "median_lead_days": 0.0,
+      "false_alarms_per_100_nights": 0.86,
+      "false_alarms_per_year": 3.2,
+      "sens_moderate": 0.946,
+      "sens_mild": 0.557,
+      "episodes": 435,
+      "sens_ci_low": 0.767,
+      "sens_ci_high": 0.84,
+      "met_budget": true
+    }
+  ],
+  "paired_sensitivity_differences": {
+    "Resting HR only": {
+      "vigil_minus_this": 0.391,
+      "ci_low": 0.341,
+      "ci_high": 0.441
+    },
+    "2-of-5 metrics, same night": {
+      "vigil_minus_this": 0.055,
+      "ci_low": 0.023,
+      "ci_high": 0.089
+    },
+    "without the trend rule": {
+      "vigil_minus_this": 0.055,
+      "ci_low": 0.023,
+      "ci_high": 0.089
+    },
+    "without two-metric agreement": {
+      "vigil_minus_this": 0.57,
+      "ci_low": 0.519,
+      "ci_high": 0.619
+    },
+    "with the baseline guard on": {
+      "vigil_minus_this": 0.067,
+      "ci_low": 0.037,
+      "ci_high": 0.098
+    },
+    "with mean/SD baselines": {
+      "vigil_minus_this": -0.014,
+      "ci_low": -0.041,
+      "ci_high": 0.015
+    }
+  },
+  "dev_curves": {
+    "Resting HR only": [
+      {
+        "knob": 1.5,
+        "sensitivity": 0.639,
+        "caught_before_symptoms": 0.428,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 5.52,
+        "false_alarms_per_year": 20.1,
+        "sens_moderate": 0.73,
+        "sens_mild": 0.512,
+        "episodes": 208
+      },
+      {
+        "knob": 1.75,
+        "sensitivity": 0.615,
+        "caught_before_symptoms": 0.423,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 4.96,
+        "false_alarms_per_year": 18.1,
+        "sens_moderate": 0.713,
+        "sens_mild": 0.477,
+        "episodes": 208
+      },
+      {
+        "knob": 2.0,
+        "sensitivity": 0.615,
+        "caught_before_symptoms": 0.423,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 4.74,
+        "false_alarms_per_year": 17.3,
+        "sens_moderate": 0.713,
+        "sens_mild": 0.477,
+        "episodes": 208
+      },
+      {
+        "knob": 2.25,
+        "sensitivity": 0.582,
+        "caught_before_symptoms": 0.38,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 3.05,
+        "false_alarms_per_year": 11.1,
+        "sens_moderate": 0.697,
+        "sens_mild": 0.419,
+        "episodes": 208
+      },
+      {
+        "knob": 2.5,
+        "sensitivity": 0.534,
+        "caught_before_symptoms": 0.346,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 2.78,
+        "false_alarms_per_year": 10.1,
+        "sens_moderate": 0.664,
+        "sens_mild": 0.349,
+        "episodes": 208
+      },
+      {
+        "knob": 2.75,
+        "sensitivity": 0.495,
+        "caught_before_symptoms": 0.303,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 1.79,
+        "false_alarms_per_year": 6.5,
+        "sens_moderate": 0.631,
+        "sens_mild": 0.302,
+        "episodes": 208
+      },
+      {
+        "knob": 3.0,
+        "sensitivity": 0.476,
+        "caught_before_symptoms": 0.288,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 1.73,
+        "false_alarms_per_year": 6.3,
+        "sens_moderate": 0.598,
+        "sens_mild": 0.302,
+        "episodes": 208
+      },
+      {
+        "knob": 3.5,
+        "sensitivity": 0.385,
+        "caught_before_symptoms": 0.226,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.93,
+        "false_alarms_per_year": 3.4,
+        "sens_moderate": 0.525,
+        "sens_mild": 0.186,
+        "episodes": 208
+      },
+      {
+        "knob": 4.0,
+        "sensitivity": 0.365,
+        "caught_before_symptoms": 0.207,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.84,
+        "false_alarms_per_year": 3.1,
+        "sens_moderate": 0.5,
+        "sens_mild": 0.174,
+        "episodes": 208
+      },
+      {
+        "knob": 5.0,
+        "sensitivity": 0.188,
+        "caught_before_symptoms": 0.111,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.19,
+        "false_alarms_per_year": 0.7,
+        "sens_moderate": 0.262,
+        "sens_mild": 0.081,
+        "episodes": 208
+      }
+    ],
+    "2-of-5 metrics, same night": [
+      {
+        "knob": 1.5,
+        "sensitivity": 0.812,
+        "caught_before_symptoms": 0.635,
+        "median_lead_days": 1.0,
+        "false_alarms_per_100_nights": 3.71,
+        "false_alarms_per_year": 13.5,
+        "sens_moderate": 0.91,
+        "sens_mild": 0.674,
+        "episodes": 208
+      },
+      {
+        "knob": 1.75,
+        "sensitivity": 0.837,
+        "caught_before_symptoms": 0.625,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 2.55,
+        "false_alarms_per_year": 9.3,
+        "sens_moderate": 0.959,
+        "sens_mild": 0.663,
+        "episodes": 208
+      },
+      {
+        "knob": 2.0,
+        "sensitivity": 0.817,
+        "caught_before_symptoms": 0.601,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 1.9,
+        "false_alarms_per_year": 6.9,
+        "sens_moderate": 0.984,
+        "sens_mild": 0.581,
+        "episodes": 208
+      },
+      {
+        "knob": 2.25,
+        "sensitivity": 0.716,
+        "caught_before_symptoms": 0.486,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.98,
+        "false_alarms_per_year": 3.6,
+        "sens_moderate": 0.951,
+        "sens_mild": 0.384,
+        "episodes": 208
+      },
+      {
+        "knob": 2.5,
+        "sensitivity": 0.668,
+        "caught_before_symptoms": 0.433,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.64,
+        "false_alarms_per_year": 2.3,
+        "sens_moderate": 0.893,
+        "sens_mild": 0.349,
+        "episodes": 208
+      },
+      {
+        "knob": 2.75,
+        "sensitivity": 0.615,
+        "caught_before_symptoms": 0.37,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.32,
+        "false_alarms_per_year": 1.2,
+        "sens_moderate": 0.861,
+        "sens_mild": 0.267,
+        "episodes": 208
+      },
+      {
+        "knob": 3.0,
+        "sensitivity": 0.548,
+        "caught_before_symptoms": 0.332,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.23,
+        "false_alarms_per_year": 0.8,
+        "sens_moderate": 0.795,
+        "sens_mild": 0.198,
+        "episodes": 208
+      },
+      {
+        "knob": 3.5,
+        "sensitivity": 0.389,
+        "caught_before_symptoms": 0.221,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.07,
+        "false_alarms_per_year": 0.3,
+        "sens_moderate": 0.623,
+        "sens_mild": 0.058,
+        "episodes": 208
+      },
+      {
+        "knob": 4.0,
+        "sensitivity": 0.293,
+        "caught_before_symptoms": 0.163,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.02,
+        "false_alarms_per_year": 0.1,
+        "sens_moderate": 0.484,
+        "sens_mild": 0.023,
+        "episodes": 208
+      },
+      {
+        "knob": 5.0,
+        "sensitivity": 0.106,
+        "caught_before_symptoms": 0.048,
+        "median_lead_days": -1.0,
+        "false_alarms_per_100_nights": 0.0,
+        "false_alarms_per_year": 0.0,
+        "sens_moderate": 0.18,
+        "sens_mild": 0.0,
+        "episodes": 208
+      }
+    ],
+    "Vigil": [
+      {
+        "knob": 1.0,
+        "sensitivity": 0.808,
+        "caught_before_symptoms": 0.62,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 4.04,
+        "false_alarms_per_year": 14.7,
+        "sens_moderate": 0.844,
+        "sens_mild": 0.756,
+        "episodes": 208
+      },
+      {
+        "knob": 1.5,
+        "sensitivity": 0.87,
+        "caught_before_symptoms": 0.611,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 2.61,
+        "false_alarms_per_year": 9.5,
+        "sens_moderate": 0.943,
+        "sens_mild": 0.767,
+        "episodes": 208
+      },
+      {
+        "knob": 2.0,
+        "sensitivity": 0.861,
+        "caught_before_symptoms": 0.529,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 1.67,
+        "false_alarms_per_year": 6.1,
+        "sens_moderate": 0.975,
+        "sens_mild": 0.698,
+        "episodes": 208
+      },
+      {
+        "knob": 2.5,
+        "sensitivity": 0.827,
+        "caught_before_symptoms": 0.519,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 1.19,
+        "false_alarms_per_year": 4.3,
+        "sens_moderate": 0.975,
+        "sens_mild": 0.616,
+        "episodes": 208
+      },
+      {
+        "knob": 3.0,
+        "sensitivity": 0.808,
+        "caught_before_symptoms": 0.471,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.82,
+        "false_alarms_per_year": 3.0,
+        "sens_moderate": 0.975,
+        "sens_mild": 0.57,
+        "episodes": 208
+      },
+      {
+        "knob": 3.5,
+        "sensitivity": 0.745,
+        "caught_before_symptoms": 0.423,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.61,
+        "false_alarms_per_year": 2.2,
+        "sens_moderate": 0.943,
+        "sens_mild": 0.465,
+        "episodes": 208
+      },
+      {
+        "knob": 4.0,
+        "sensitivity": 0.707,
+        "caught_before_symptoms": 0.409,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.49,
+        "false_alarms_per_year": 1.8,
+        "sens_moderate": 0.918,
+        "sens_mild": 0.407,
+        "episodes": 208
+      },
+      {
+        "knob": 5.0,
+        "sensitivity": 0.659,
+        "caught_before_symptoms": 0.385,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.34,
+        "false_alarms_per_year": 1.3,
+        "sens_moderate": 0.902,
+        "sens_mild": 0.314,
+        "episodes": 208
+      },
+      {
+        "knob": 6.0,
+        "sensitivity": 0.62,
+        "caught_before_symptoms": 0.361,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.26,
+        "false_alarms_per_year": 1.0,
+        "sens_moderate": 0.852,
+        "sens_mild": 0.291,
+        "episodes": 208
+      },
+      {
+        "knob": 8.0,
+        "sensitivity": 0.577,
+        "caught_before_symptoms": 0.341,
+        "median_lead_days": 0.0,
+        "false_alarms_per_100_nights": 0.23,
+        "false_alarms_per_year": 0.8,
+        "sens_moderate": 0.828,
+        "sens_mild": 0.221,
+        "episodes": 208
+      }
+    ]
+  }
+}

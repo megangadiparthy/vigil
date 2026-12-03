@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" font-family="-apple-system,Segoe UI,Roboto,sans-serif" font-size="12">
+<rect width="640" height="380" fill="#ffffff"/>
+<line x1="56" x2="624" y1="336.0" y2="336.0" stroke="#ebe9e3"/>
+<text x="48" y="340.0" text-anchor="end" fill="#6b6b70">0%</text>
+<line x1="56" x2="624" y1="256.0" y2="256.0" stroke="#ebe9e3"/>
+<text x="48" y="260.0" text-anchor="end" fill="#6b6b70">25%</text>
+<line x1="56" x2="624" y1="176.0" y2="176.0" stroke="#ebe9e3"/>
+<text x="48" y="180.0" text-anchor="end" fill="#6b6b70">50%</text>
+<line x1="56" x2="624" y1="96.0" y2="96.0" stroke="#ebe9e3"/>
+<text x="48" y="100.0" text-anchor="end" fill="#6b6b70">75%</text>
+<line x1="56" x2="624" y1="16.0" y2="16.0" stroke="#ebe9e3"/>
+<text x="48" y="20.0" text-anchor="end" fill="#6b6b70">100%</text>
+<text x="56.0" y="354" text-anchor="middle" fill="#6b6b70">0</text>
+<text x="198.0" y="354" text-anchor="middle" fill="#6b6b70">1</text>
+<text x="340.0" y="354" text-anchor="middle" fill="#6b6b70">2</text>
+<text x="482.0" y="354" text-anchor="middle" fill="#6b6b70">3</text>
+<text x="624.0" y="354" text-anchor="middle" fill="#6b6b70">4</text>
+<line x1="198.0" x2="198.0" y1="16" y2="336" stroke="#6b6b70" stroke-dasharray="4 4"/>
+<text x="202.0" y="28" fill="#6b6b70">budget</text>
+<text x="340" y="372" text-anchor="middle" fill="#1d1d1f">False alarms per 100 healthy nights</text>
+<text transform="translate(16 176) rotate(-90)" text-anchor="middle" fill="#1d1d1f">Illnesses caught</text>
+<polyline fill="none" stroke="#9a9aa2" stroke-width="2.2" points="83.0,275.8 175.3,219.2 188.1,212.8 301.7,183.7 310.2,177.6 450.8,165.1 489.1,149.8"/>
+<circle cx="83.0" cy="275.8" r="2.8" fill="#9a9aa2"/>
+<circle cx="175.3" cy="219.2" r="2.8" fill="#9a9aa2"/>
+<circle cx="188.1" cy="212.8" r="2.8" fill="#9a9aa2"/>
+<circle cx="301.7" cy="183.7" r="2.8" fill="#9a9aa2"/>
+<circle cx="310.2" cy="177.6" r="2.8" fill="#9a9aa2"/>
+<circle cx="450.8" cy="165.1" r="2.8" fill="#9a9aa2"/>
+<circle cx="489.1" cy="149.8" r="2.8" fill="#9a9aa2"/>
+<rect x="414" y="277" width="14" height="4" fill="#9a9aa2"/>
+<text x="434" y="283" fill="#1d1d1f">Resting HR only</text>
+<polyline fill="none" stroke="#e0a100" stroke-width="2.2" points="56.0,302.1 58.8,242.2 65.9,211.5 88.7,160.6 101.4,139.2 146.9,122.2 195.2,106.9 325.8,74.6 418.1,68.2 582.8,76.2"/>
+<circle cx="56.0" cy="302.1" r="2.8" fill="#e0a100"/>
+<circle cx="58.8" cy="242.2" r="2.8" fill="#e0a100"/>
+<circle cx="65.9" cy="211.5" r="2.8" fill="#e0a100"/>
+<circle cx="88.7" cy="160.6" r="2.8" fill="#e0a100"/>
+<circle cx="101.4" cy="139.2" r="2.8" fill="#e0a100"/>
+<circle cx="146.9" cy="122.2" r="2.8" fill="#e0a100"/>
+<circle cx="195.2" cy="106.9" r="2.8" fill="#e0a100"/>
+<circle cx="325.8" cy="74.6" r="2.8" fill="#e0a100"/>
+<circle cx="418.1" cy="68.2" r="2.8" fill="#e0a100"/>
+<circle cx="582.8" cy="76.2" r="2.8" fill="#e0a100"/>
+<rect x="414" y="295" width="14" height="4" fill="#e0a100"/>
+<text x="434" y="301" fill="#1d1d1f">2-of-5 metrics, same night</text>
+<polyline fill="none" stroke="#2f6fdf" stroke-width="2.2" points="88.7,151.4 92.9,137.6 104.3,125.1 125.6,109.8 142.6,97.6 172.4,77.4 225.0,71.4 293.1,60.5 426.6,57.6 624.0,77.4"/>
+<circle cx="88.7" cy="151.4" r="2.8" fill="#2f6fdf"/>
+<circle cx="92.9" cy="137.6" r="2.8" fill="#2f6fdf"/>
+<circle cx="104.3" cy="125.1" r="2.8" fill="#2f6fdf"/>
+<circle cx="125.6" cy="109.8" r="2.8" fill="#2f6fdf"/>
+<circle cx="142.6" cy="97.6" r="2.8" fill="#2f6fdf"/>
+<circle cx="172.4" cy="77.4" r="2.8" fill="#2f6fdf"/>
+<circle cx="225.0" cy="71.4" r="2.8" fill="#2f6fdf"/>
+<circle cx="293.1" cy="60.5" r="2.8" fill="#2f6fdf"/>
+<circle cx="426.6" cy="57.6" r="2.8" fill="#2f6fdf"/>
+<circle cx="624.0" cy="77.4" r="2.8" fill="#2f6fdf"/>
+<rect x="414" y="313" width="14" height="4" fill="#2f6fdf"/>
+<text x="434" y="319" fill="#1d1d1f">Vigil</text>
+</svg>
